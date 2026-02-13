@@ -9,7 +9,7 @@ A quick developer-themed endless runner for short, replayable breaks.
 - Power-ups: `hotfix` (one shield hit), `coffee` (brief slowdown).
 - Hit an obstacle without shield and the run ends.
 
-## Controls
+## The Controls
 
 - `Space` / `ArrowUp` / Tap: Jump
 - `ArrowDown`: Fast drop
