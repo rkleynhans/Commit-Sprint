@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Commit Sprint</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="gameCanvas" aria-label="Commit Sprint game"></canvas>
+
+      <div id="hud" aria-live="polite">
+        <div class="panel">
+          <span class="label">score</span>
+          <span id="scoreValue">0</span>
+        </div>
+        <div id="rightHud">
+          <div class="panel">
+            <span class="label">best</span>
+            <span id="bestValue">0</span>
+          </div>
+          <button id="resetBestBtn" type="button" title="Reset best (H)">Reset</button>
+        </div>
+      </div>
+
+      <div id="statusLine">tests passing</div>
+      <div id="shieldBadge" hidden>shield x1</div>
+
+      <section id="overlay" role="dialog" aria-modal="false">
+        <h1>Commit Sprint</h1>
+        <p id="overlayMessage">Press Space / Tap to start</p>
+        <p class="subtle">Jump: Space / ↑ / Tap</p>
+        <p class="subtle">Drop: ↓ &nbsp; Restart: R &nbsp; Reset best: H</p>
+        <p class="subtle">High score: <span id="overlayBest">0</span></p>
+        <p id="overlayRunTime" class="subtle"></p>
+      </section>
+    </main>
+
+    <script src="game.js" defer></script>
+  </body>
+</html>
